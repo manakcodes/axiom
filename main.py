@@ -2,14 +2,14 @@ from fastapi import FastAPI, status
 from fastapi.responses import JSONResponse
 from datetime import datetime, timezone
 
-from .routers.convert import CONVERT_ROUTER
-from .routers.fun_math import FUN_ROUTER
-from .routers.geometry import GEOMETRY_ROUTER
-from .routers.health import HEALTH_ROUTER
-from .routers.numbers import NUMBERS_ROUTER
-from .routers.sequences import SEQUENCES_ROUTER
-from .routers.statistics import STATISTICS_ROUTER
-from .routers.test import TEST_ROUTER
+from routers.convert import CONVERT_ROUTER
+from routers.fun_math import FUN_ROUTER
+from routers.geometry import GEOMETRY_ROUTER
+from routers.health import HEALTH_ROUTER
+from routers.numbers import NUMBERS_ROUTER
+from routers.sequences import SEQUENCES_ROUTER
+from routers.statistics import STATISTICS_ROUTER
+from routers.test import TEST_ROUTER
 
 
 app = FastAPI(title="axiom", description="Math Utility API", version="1.0.0")
