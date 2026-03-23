@@ -1,18 +1,16 @@
-import uvicorn
 from fastapi import FastAPI, status
 from fastapi.responses import JSONResponse
 from datetime import datetime, timezone
 
-from .routers import (
-    convert,
-    fun_math,
-    geometry,
-    health,
-    numbers,
-    sequences,
-    statistics,
-    test,
-)
+from .routers.convert import CONVERT_ROUTER
+from .routers.fun_math import FUN_ROUTER
+from .routers.geometry import GEOMETRY_ROUTER
+from .routers.health import HEALTH_ROUTER
+from .routers.numbers import NUMBERS_ROUTER
+from .routers.sequences import SEQUENCES_ROUTER
+from .routers.statistics import STATISTICS_ROUTER
+from .routers.test import TEST_ROUTER
+
 
 app = FastAPI(title="axiom", description="Math Utility API", version="1.0.0")
 
@@ -74,14 +72,14 @@ async def index():
 
 
 all_routers = [
-    health.HEALTH_ROUTER,
-    test.TEST_ROUTER,
-    numbers.NUMBERS_ROUTER,
-    geometry.GEOMETRY_ROUTER,
-    statistics.STATISTICS_ROUTER,
-    sequences.SEQUENCES_ROUTER,
-    fun_math.FUN_ROUTER,
-    convert.CONVERT_ROUTER,
+    HEALTH_ROUTER,
+    TEST_ROUTER,
+    NUMBERS_ROUTER,
+    GEOMETRY_ROUTER,
+    STATISTICS_ROUTER,
+    SEQUENCES_ROUTER,
+    FUN_ROUTER,
+    CONVERT_ROUTER,
 ]
 
 
