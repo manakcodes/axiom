@@ -2,8 +2,8 @@ from time import time
 from typing import List
 from fastapi import APIRouter, Body, Path
 from starlette.status import HTTP_200_OK
-from ..schema.api_response import API_RESPONSE
-from ..utility.statistics_utility import get_statistical_param
+from schema.api_response import API_RESPONSE
+from utility.statistics_utility import get_statistical_param
 
 STATISTICS_ROUTER = APIRouter(prefix="/statistics", tags=["STATISTICS"])
 

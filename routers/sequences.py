@@ -1,7 +1,7 @@
 from time import time
 from fastapi import APIRouter, Query, status
-from ..schema.api_response import API_RESPONSE
-from ..utility.sequences_utility import (
+from schema.api_response import API_RESPONSE
+from utility.sequences_utility import (
     arithmetic_sequence,
     geometric_sequence,
     square_numbers,

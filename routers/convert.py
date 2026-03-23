@@ -1,7 +1,7 @@
 from time import time
 from fastapi import APIRouter, Query, status
-from ..schema.api_response import API_RESPONSE
-from ..utility.convert_utility import (
+from schema.api_response import API_RESPONSE
+from utility.convert_utility import (
     decimal_to_binary,
     decimal_to_hex,
     decimal_to_octal,

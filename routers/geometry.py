@@ -1,7 +1,7 @@
 from time import time
 from fastapi import APIRouter, Path, Query, status
-from ..schema.api_response import API_RESPONSE
-from ..utility.geometry_utility import (
+from schema.api_response import API_RESPONSE
+from utility.geometry_utility import (
     circle,
     cone,
     cube,

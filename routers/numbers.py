@@ -1,7 +1,7 @@
 from time import time
 from fastapi import APIRouter, Query, status
-from ..schema.api_response import API_RESPONSE
-from ..utility.numbers_utility import (
+from schema.api_response import API_RESPONSE
+from utility.numbers_utility import (
     is_prime,
     generate_primes,
     nth_prime,
