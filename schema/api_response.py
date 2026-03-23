@@ -21,9 +21,9 @@ def API_RESPONSE(
         "message": message,
         "error_message": error_message,
         "data": data,
-        'meta': {
+        "meta": {
             "route": route,
-            "execution_time": time.time() - execution_time,
+            "execution_time": round(time.time() - execution_time, 4),
             "timestamp": timestamp,
         },
     }
