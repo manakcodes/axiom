@@ -3,6 +3,25 @@
 A fast, lightweight, and developer-friendly **Mathematical Utility API** built with `FastAPI`.
 Covers mathematical domains with 60+ endpoints and a consistent, predictable response structure.
 
+## 🐙 Live Demo
+
+🔗 **Base URL:** https://axiom-5v6t.onrender.com
+
+> **NOTE:** Hosted on Render free tier — first request may take 30-60 seconds to wake up.
+> All subsequent requests respond instantly.
+
+> 🚨 **Hosted on Render free tier** — if the API hasn't been visited recently it will
+> take **30-60 seconds** to wake up on the first request. Subsequent requests are instant.
+
+|     | Link                                                              | Description                                |
+| --- | ----------------------------------------------------------------- | ------------------------------------------ |
+| 🏠  | [Index](https://axiom-5v6t.onrender.com/health)                   | All routers, endpoint counts, links        |
+| 🩺  | [Health Status](https://axiom-5v6t.onrender.com/health/status)    | Server health, Python version, system info |
+| 🏓  | [Ping](https://axiom-5v6t.onrender.com/health/ping)               | Lightweight alive check — hit this first   |
+| 🧪  | [Response Reference](https://axiom-5v6t.onrender.com/health/test) | Success and failure response structure     |
+| 📖  | [Swagger UI](https://axiom-5v6t.onrender.com/docs)                | Interactive API documentation              |
+| 📄  | [ReDoc](https://axiom-5v6t.onrender.com/redoc)                    | Clean API reference                        |
+
 ## 🧮 **Features**
 
 - 60+ endpoints across 7 mathematical domains
@@ -115,22 +134,6 @@ uvicorn axiom.main:app --reload --port 8000
 | `POST` | `/statistics/standard_deviation/`  | Standard deviation           |
 | `POST` | `/statistics/statistical_summary/` | All of the above in one shot |
 
-### Probability `/probability`
-
-| Method | Endpoint                               | Description                  |
-| ------ | -------------------------------------- | ---------------------------- |
-| `GET`  | `/probability/coin/flip`               | Heads or tails               |
-| `GET`  | `/probability/coin/flip?n=10`          | Flip N times                 |
-| `GET`  | `/probability/dice/roll?sides=6`       | Roll a dice                  |
-| `GET`  | `/probability/dice/roll?sides=6&n=5`   | Roll N dice                  |
-| `GET`  | `/probability/dice/roll?notation=3d6`  | DnD notation roll            |
-| `GET`  | `/probability/cards/draw?n=5`          | Draw N cards                 |
-| `GET`  | `/probability/cards/draw/poker`        | Draw a poker hand            |
-| `GET`  | `/probability/lottery?range=49&pick=6` | Pick 6 from 49               |
-| `GET`  | `/probability/birthday?people=23`      | Birthday paradox probability |
-| `GET`  | `/probability/combinations?n=10&r=3`   | nCr                          |
-| `GET`  | `/probability/permutations?n=10&r=3`   | nPr                          |
-
 ### Convert `/convert`
 
 | Method | Endpoint                                | Description        |
@@ -162,15 +165,6 @@ uvicorn axiom.main:app --reload --port 8000
 | `GET`  | `/fun/kaprekar/routine?n=1234`        | Run Kaprekar routine             |
 | `GET`  | `/fun/narcissistic/generate?digits=3` | All 3-digit narcissistic numbers |
 | `GET`  | `/fun/goldbachs?n=28`                 | Express 28 as sum of two primes  |
-
-### Health `/health`
-
-| Method | Endpoint         | Description                            |
-| ------ | ---------------- | -------------------------------------- |
-| `GET`  | `/health`        | Full index — all routers and links     |
-| `GET`  | `/health/status` | Server health and system info          |
-| `GET`  | `/health/test`   | Success and failure response reference |
-| `GET`  | `/health/ping`   | Lightweight alive check                |
 
 ---
 
